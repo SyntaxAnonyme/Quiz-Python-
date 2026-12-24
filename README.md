@@ -1,11 +1,19 @@
-# Quiz Python
+<p align="center">
+  <img src="logo.png" alt="Quiz Python logo" width="160">
+</p>
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://syntaxanonyme.github.io/Quiz-Python-/)
-[![Python Quiz](https://img.shields.io/badge/Python-Quiz-FACC15?style=for-the-badge&logo=python&logoColor=white)](https://syntaxanonyme.github.io/Quiz-Python-/)
-![Languages](https://img.shields.io/badge/Languages-AR_%7C_FR_%7C_EN-16A34A?style=for-the-badge)
-![Stack](https://img.shields.io/badge/HTML_%7C_CSS_%7C_JS-0F172A?style=for-the-badge)
+<h1 align="center">Quiz Python</h1>
 
-**Try it online:** [syntaxanonyme.github.io/Quiz-Python-](https://syntaxanonyme.github.io/Quiz-Python-/)
+<p align="center">
+  <a href="https://syntaxanonyme.github.io/Quiz-Python-/"><img src="https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Demo"></a>
+  <a href="https://syntaxanonyme.github.io/Quiz-Python-/"><img src="https://img.shields.io/badge/Python-Quiz-FACC15?style=for-the-badge&logo=python&logoColor=white" alt="Python Quiz"></a>
+  <img src="https://img.shields.io/badge/Languages-AR_%7C_FR_%7C_EN-16A34A?style=for-the-badge" alt="Languages">
+  <img src="https://img.shields.io/badge/HTML_%7C_CSS_%7C_JS-0F172A?style=for-the-badge" alt="Stack">
+</p>
+
+<p align="center">
+  <b>Try it online:</b> <a href="https://syntaxanonyme.github.io/Quiz-Python-/">syntaxanonyme.github.io/Quiz-Python-</a>
+</p>
 
 A multilingual quiz website about the Python language, built with plain HTML, CSS and JavaScript.
 Players choose a language (Arabic, French or English) and a level, answer 10 multiple-choice
