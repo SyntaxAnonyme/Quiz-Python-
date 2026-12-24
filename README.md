@@ -1,6 +1,11 @@
 # Quiz Python
 
-**Live demo:** [https://syntaxanonyme.github.io/Quiz-Python-/](https://syntaxanonyme.github.io/Quiz-Python-/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://syntaxanonyme.github.io/Quiz-Python-/)
+[![Python Quiz](https://img.shields.io/badge/Python-Quiz-FACC15?style=for-the-badge&logo=python&logoColor=white)](https://syntaxanonyme.github.io/Quiz-Python-/)
+![Languages](https://img.shields.io/badge/Languages-AR_%7C_FR_%7C_EN-16A34A?style=for-the-badge)
+![Stack](https://img.shields.io/badge/HTML_%7C_CSS_%7C_JS-0F172A?style=for-the-badge)
+
+**Try it online:** [syntaxanonyme.github.io/Quiz-Python-](https://syntaxanonyme.github.io/Quiz-Python-/)
 
 A multilingual quiz website about the Python language, built with plain HTML, CSS and JavaScript.
 Players choose a language (Arabic, French or English) and a level, answer 10 multiple-choice
