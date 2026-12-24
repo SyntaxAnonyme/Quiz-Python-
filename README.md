@@ -1,5 +1,7 @@
 # Quiz Python
 
+**Live demo:** [https://syntaxanonyme.github.io/Quiz-Python-/](https://syntaxanonyme.github.io/Quiz-Python-/)
+
 A multilingual quiz website about the Python language, built with plain HTML, CSS and JavaScript.
 Players choose a language (Arabic, French or English) and a level, answer 10 multiple-choice
 questions against a 10-minute timer, then see a full correction and can download it as a PDF.
@@ -101,5 +103,10 @@ Netlify or any static hosting. Just upload the folder content.
 - The PDF is created with the browser's print window: choose **Save as PDF** as the printer.
 
 ## Author
+
+**Aymane Lamjammal**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aymane-lamjammal-0a30a4430)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/aymane_lamj)
 
 &copy; 2026 Aymane Lamjammal
